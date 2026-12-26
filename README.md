@@ -1,63 +1,9 @@
-<h1 align="center">Hi 👋 I'm Tomás Gonçalves</h1>
-<p align="center">
-  Backend & Integrations Developer • Masters in Cibersecurity • Information Systems Engineer 
-</p>
+I build backend services and integrations in Portugal. I’m also pursuing an MSc in Cybersecurity at IPVC.
 
-<p align="center">
-  <!-- Followers -->
-  <a href="https://github.com/somat27">
-    <img src="https://img.shields.io/github/followers/somat27?style=flat&label=followers&color=a855f7" alt="GitHub Followers"/>
+**What I’m working on**
 
-  </a>
-  <!-- Visitors -->
-  <a href="https://visitor-badge.laobi.icu/badge?page_id=somat27.somat27">
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=somat27.somat27" alt="Profile Visitors"/>
-  </a>
-</p>
+- **MaGo** — Bringing my personal tools together in a self-hosted system.
+- **Homelab** — Automating deployments and managing my home network.
+- **MSc research** — Testing authorization in web applications and APIs.
 
-## TryHackMe
-
-[![TryHackMe](thm_badge.png)](https://tryhackme.com/p/Somat27)
-
-## Certifications & Education
-- 🎓 **MSc in Cibersecurity**, Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Viana do Castelo
-- 🎓 **BSc in Information Systems Engineering**, University of Minho  
-
----
-
-<br/>
-<div align="center" style="display:flex;justify-content:center;flex-wrap:wrap;gap:0;">
-  <picture>
-    <source
-      srcset="https://github-readme-stats.vercel.app/api?username=somat27&show_icons=true&rank_icon=github&hide_title=true&hide_border=true&theme=tokyonight"
-      media="(prefers-color-scheme: dark)"
-    />
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=somat27&show_icons=true&rank_icon=github&hide_title=true&hide_border=true"
-      alt="GitHub Stats"
-      style="display:block;margin:0;"
-    />
-  </picture>
-  <picture>
-    <source
-      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=somat27&layout=compact&hide_border=true&theme=tokyonight"
-      media="(prefers-color-scheme: dark)"
-    />
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=somat27&layout=compact&hide_border=true"
-      alt="Top Languages"
-      style="display:block;margin:0;"
-    />
-  </picture>
-  <picture>
-    <source
-      srcset="https://streak-stats.demolab.com?user=somat27&hide_border=true&theme=tokyonight"
-      media="(prefers-color-scheme: dark)"
-    />
-    <img
-      src="https://streak-stats.demolab.com?user=somat27&hide_border=true"
-      alt="GitHub Streak"
-      style="display:block;margin:0;"
-    />
-  </picture>
-</div>
+**Selected university projects** · [Distributed marketplace](https://github.com/somat27/UM-Projects/tree/main/UM-FSD) · [Linux shell & monitor](https://github.com/somat27/UM-Projects/tree/main/UM-SO) · [Integrations app](https://github.com/somat27/UM-Projects/tree/main/UM-IAIE)
